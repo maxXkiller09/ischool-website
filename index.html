@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduMETA The i-SCHOOL Deoria</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0b4f8a;--pink:#e30b7e;--orange:#f47b20;--yellow:#ffd21f;--sky:#e6f4fd;--ink:#1d2b3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+h1,h2,h3{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.2}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 12px #0002;padding:8px 16px}
+.brand{font-family:'Baloo 2',sans-serif;font-weight:800;color:var(--blue)}
+nav{display:flex;gap:18px;overflow-x:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;white-space:nowrap;font-size:.95rem}
+.wrap{max-width:1040px;margin:auto;padding:52px 20px}
+section{scroll-margin-top:70px}
+.hero{background:var(--sky)}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center;padding-top:28px}
+.logo{border-radius:16px;max-width:360px;margin-bottom:16px}
+h1{font-size:2.3rem;color:var(--blue)}
+h2{font-size:1.9rem;color:var(--blue);text-align:center;margin-bottom:24px}
+h2:after{content:"";display:block;width:70px;height:5px;border-radius:5px;margin:8px auto 0;background:linear-gradient(90deg,var(--pink),var(--orange),var(--yellow))}
+.btn{display:inline-block;margin:16px 8px 0 0;padding:11px 24px;border-radius:30px;background:var(--pink);color:#fff;text-decoration:none;font-weight:700}
+.btn.alt{background:var(--blue)}
+.photo{border-radius:24px;box-shadow:0 12px 30px #0b4f8a33;border:6px solid #fff;width:100%}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 6px 20px #0001;border-top:6px solid var(--orange)}
+.card:nth-child(3n+2){border-color:var(--pink)}
+.card:nth-child(3n){border-color:var(--blue)}
+.tint{background:var(--sky)}
+.center{text-align:center;max-width:680px;margin:auto}
+.gallery{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+figure{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px #0002}
+figure img{width:100%;height:230px;object-fit:cover;object-position:center 40%}
+figcaption{padding:8px 12px;font-weight:700;font-size:.9rem}
+.cta{background:var(--blue);color:#fff;text-align:center}
+.cta h2{color:#fff}
+footer{background:#08365f;color:#fff;text-align:center;padding:24px 16px;font-size:.9rem}
+.contact a{color:var(--blue);font-weight:700;word-break:break-word}
+</style>
+</head>
+<body>
+<header><div class="brand">EduMETA The i-SCHOOL, Deoria</div>
+<nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#features">Why us</a><a href="#gallery">Gallery</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><div class="wrap">
+<div><img class="logo" src="img/logo.jpg" alt="The i-SCHOOL logo: Care, Commitment, Creativity">
+<h1>Where learning begins with joy!</h1>
+<p>Pre and primary school in Umanagar, Deoria. Toddlers program to Class 5.</p>
+<a class="btn" href="#admissions">Admission enquiry</a><a class="btn alt" href="tel:+917985266465">Call 7985266465</a></div>
+<img class="photo" src="img/independence.jpg" alt="Children in costume celebrating Independence Day">
+</div></div>
+<section id="about"><div class="wrap grid">
+<img class="photo" src="img/gate.jpg" alt="School entrance gate">
+<div><h2>About our school</h2><p>EduMETA The i-SCHOOL Deoria is a pre and primary school built on Care, Commitment and Creativity.</p><br><p><b>Our mission:</b> to enable all children to reach their potential with happiness.</p><br><p><b>School timings:</b> 7:30 AM to 2:00 PM</p></div></div></section>
+<section id="programs" class="tint"><div class="wrap"><h2>Our programs</h2><div class="grid">
+<div class="card"><h3>Toddlers Program</h3><p>A gentle first step into learning.</p></div>
+<div class="card"><h3>Playgroup</h3><p>Learning through play and friendship.</p></div>
+<div class="card"><h3>Nursery</h3><p>Building language, numbers and confidence.</p></div>
+<div class="card"><h3>KG-1 and KG-2</h3><p>Getting ready for primary school.</p></div>
+<div class="card"><h3>Class 1 to 5</h3><p>Strong foundations with activity-based learning.</p></div></div></div></section>
+<section id="features"><div class="wrap"><h2>Why choose us</h2><div class="grid">
+<div class="card"><h3>Value education</h3><p>International learning pattern with value education.</p></div>
+<div class="card"><h3>RABL</h3><p>Real Activity Based Learning.</p></div>
+<div class="card"><h3>Worksheets</h3><p>Intellectual worksheets for class learning.</p></div>
+<div class="card"><h3>eduMETA App</h3><p>A learning app from eduMETA.</p></div></div></div></section>
+<section id="gallery" class="tint"><div class="wrap"><h2>Life at our school</h2><div class="gallery">
+<figure><img src="img/sports.jpg" alt="Guests at the Annual Sports Day" loading="lazy"><figcaption>Annual Sports Day</figcaption></figure>
+<figure><img src="img/torch.jpg" alt="Students with sports torches" loading="lazy"><figcaption>Torch march</figcaption></figure>
+<figure><img src="img/janmashtami.jpg" alt="Festive celebration in costume" loading="lazy"><figcaption>Festival celebration</figcaption></figure>
+<figure><img src="img/ganesh.jpg" alt="Clay Ganesh making activity" loading="lazy"><figcaption>Ganesh making</figcaption></figure>
+<figure><img src="img/childrens.jpg" alt="Child holding a Children's Day frame" loading="lazy"><figcaption>Children's Day</figcaption></figure>
+<figure><img src="img/teachers.jpg" alt="Teacher's Day celebration" loading="lazy"><figcaption>Teacher's Day</figcaption></figure>
+<figure><img src="img/ptm.jpg" alt="Family at the parent teacher meeting" loading="lazy"><figcaption>Parent teacher meeting</figcaption></figure>
+<figure><img src="img/graduation.jpg" alt="Graduation day" loading="lazy"><figcaption>Graduation 2025-26</figcaption></figure></div></div></section>
+<section id="admissions" class="cta"><div class="wrap center"><h2>Admissions</h2><p>Give your child a joyful start. Call or visit the school to ask about admission, fees and documents.</p><a class="btn" href="tel:+917985266465">Call +91 7985266465</a></div></section>
+<section id="contact" class="tint"><div class="wrap contact"><h2>Contact us</h2><div class="grid">
+<div class="card"><h3>Address</h3><p>Umanagar, Mahila Degree College, near Shiv Mandir, Deoria, Uttar Pradesh 274001</p></div>
+<div class="card"><h3>Phone and email</h3><p><a href="tel:+917985266465">+91 7985266465</a><br><a href="mailto:ranjanjais22@gmail.com">ranjanjais22@gmail.com</a></p></div>
+<div class="card"><h3>Timings and social</h3><p>7:30 AM to 2:00 PM<br>Instagram: <a href="https://www.instagram.com/edu.metatheischooldeoria/">@edu.metatheischooldeoria</a></p></div></div></div></section>
+<footer>EduMETA The i-SCHOOL Deoria · Care · Commitment · Creativity</footer>
+</body>
+</html>
